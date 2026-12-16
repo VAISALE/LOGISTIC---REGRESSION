@@ -1,2 +1,2 @@
-# LOGISTIC---REGRESSION
+# LOGISTIC-REGRESSION
 Salary Increment prediction
